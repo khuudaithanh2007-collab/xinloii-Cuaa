@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Tha lỗi cho anh nhee Cuaaaa</title>
+  <style>
+    body {
+      background-color: #fbd6e3;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+    h2 {
+      color: #444;
+      margin-top: 20px;
+      font-weight: normal;
+    }
+    h1 {
+      color: #d62828;
+      margin-top: 10px;
+    }
+    .container {
+      margin-top: 20px;
+    }
+    .sticker {
+      width: 220px;
+      border-radius: 20px;
+    }
+    .btn {
+      border: none;
+      padding: 12px 25px;
+      font-size: 18px;
+      border-radius: 10px;
+      margin: 20px;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+    .btn:hover {
+      transform: scale(1.1);
+    }
+    .yes {
+      background-color: #e63946;
+      color: white;
+    }
+    .no {
+      background-color: #2a9d8f;
+      color: white;
+      position: relative;
+    }
+  </style>
+</head>
+<body>
+  <h2>em mà out ra là đồng ý tha lỗi cho anh đó nhe =))))</h2>
+  <h1>Tha lỗi cho anh nhee Cuaaaa</h1>
+  
+  <div class="container">
+    <img src="meo.png" alt="sticker" class="sticker">
+    <div>
+      <button class="btn yes" onclick="accept()">Vâng</button>
+      <button class="btn no" id="noBtn" onmouseover="moveNo()">Không</button>
+    </div>
+  </div>
+
+  <script>
+    function accept() {
+      alert("Hehe iu Cua nhiều lắm ❤️ Cảm ơn em đã tha lỗi!");
+    }
+
+    function moveNo() {
+      const noBtn = document.getElementById("noBtn");
+      const x = Math.floor(Math.random() * (window.innerWidth - 100));
+      const y = Math.floor(Math.random() * (window.innerHeight - 100));
+      noBtn.style.position = "absolute";
+      noBtn.style.left = x + "px";
+      noBtn.style.top = y + "px";
+    }
+  </script>
+</body>
+</html>
